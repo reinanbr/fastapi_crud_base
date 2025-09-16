@@ -1,0 +1,1 @@
+# FastAPI CRUD Base Application
